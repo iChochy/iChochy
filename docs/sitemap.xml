@@ -3,6 +3,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ichochy.com/categories/index.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/posts/linux/20261005.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/categories/linux.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/tags/linux.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/tags/net.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/posts/index.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/tags/shell.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/tags/index.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/tags/web.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
+    <loc>https://ichochy.com/index.html</loc>
+    <lastmod>2026-10-05T21:35:45+08:00</lastmod>
+  </url><url>
     <loc>https://ichochy.com/tags/ai.html</loc>
     <lastmod>2026-09-30T12:43:45+08:00</lastmod>
   </url><url>
@@ -12,22 +42,7 @@
     <loc>https://ichochy.com/tags/api.html</loc>
     <lastmod>2026-09-30T12:43:45+08:00</lastmod>
   </url><url>
-    <loc>https://ichochy.com/categories/index.html</loc>
-    <lastmod>2026-09-30T12:43:45+08:00</lastmod>
-  </url><url>
     <loc>https://ichochy.com/tags/chat.html</loc>
-    <lastmod>2026-09-30T12:43:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/posts/index.html</loc>
-    <lastmod>2026-09-30T12:43:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/index.html</loc>
-    <lastmod>2026-09-30T12:43:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/web.html</loc>
-    <lastmod>2026-09-30T12:43:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/index.html</loc>
     <lastmod>2026-09-30T12:43:45+08:00</lastmod>
   </url><url>
     <loc>https://ichochy.com/posts/ai/20260930.html</loc>
@@ -40,18 +55,6 @@
     <lastmod>2026-09-22T21:32:45+08:00</lastmod>
   </url><url>
     <loc>https://ichochy.com/posts/linux/20260920.html</loc>
-    <lastmod>2026-09-20T22:25:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/categories/linux.html</loc>
-    <lastmod>2026-09-20T22:25:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/linx.html</loc>
-    <lastmod>2026-09-20T22:25:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/net.html</loc>
-    <lastmod>2026-09-20T22:25:45+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/shell.html</loc>
     <lastmod>2026-09-20T22:25:45+08:00</lastmod>
   </url><url>
     <loc>https://ichochy.com/posts/ai/20260812.html</loc>
@@ -161,9 +164,6 @@
   </url><url>
     <loc>https://ichochy.com/posts/app/20250606.html</loc>
     <lastmod>2025-06-06T11:22:36+08:00</lastmod>
-  </url><url>
-    <loc>https://ichochy.com/tags/linux.html</loc>
-    <lastmod>2025-05-28T10:33:36+08:00</lastmod>
   </url><url>
     <loc>https://ichochy.com/tags/nanopi.html</loc>
     <lastmod>2025-05-28T10:33:36+08:00</lastmod>
