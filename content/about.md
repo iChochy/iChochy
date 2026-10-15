@@ -7,7 +7,7 @@ date: 2020-07-22T12:07:59+08:00
 80后的码农，会点 Java 和 Swift，想在网络上留下点自己的记忆，创建当前网站和大家分享！
 
 ## 联系方式
-Email：[me@ichochy.com](mailto:me@ichochy.com)  
+Email：[qim.dev@icloud.com](mailto:qim.dev@icloud.com)  
 GitHub：[https://github.com/iChochy](https://github.com/iChochy)  
 
 ## 公众号    

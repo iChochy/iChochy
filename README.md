@@ -12,7 +12,7 @@ iLRC：[https://github.com/ichochy/iLRC](https://github.com/ichochy/iLRC)
 iReader：[https://github.com/ichochy/iReader](https://github.com/ichochy/iReader)  
 
 ## 联系方式
-> Email：[me@ichochy.com](mailto:me@ichochy.com)  
+> Email：[qim.dev@icloud.com](mailto:qim.dev@icloud.com)  
 > Blog：[https://ichochy.com](https://ichochy.com)  
 > GitHub：[https://github.com/ichochy](https://github.com/ichochy)  
 
