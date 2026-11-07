@@ -403,7 +403,7 @@
 				<link>https://ichochy.com/posts/shell/20221108.html</link>
 				<pubDate>Tue, 08 Nov 2022 08:22:45 +0800</pubDate>
 				<guid>https://ichochy.com/posts/shell/20221108.html</guid>
-				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;我向所有的 Linux 初学者推荐以下这些命令。&lt;/p&gt;</description>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;我向所有的 Linux 初学者推荐以下这些命令。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
 				<title>第一次通过 SSH key 免密连接 GitHub 的完整过程</title>
@@ -417,7 +417,7 @@
 				<link>https://ichochy.com/posts/software/20220902.html</link>
 				<pubDate>Fri, 02 Sep 2022 08:22:45 +0800</pubDate>
 				<guid>https://ichochy.com/posts/software/20220902.html</guid>
-				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;使用这些开源工具来记笔记。&lt;/p&gt;</description>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;使用这些开源工具来记笔记。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
 				<title>国内外免费公共 DNS 服务推荐</title>
