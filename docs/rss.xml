@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 05 Oct 2026 21:35:45 +0800</lastBuildDate>
+			<lastBuildDate>Fri, 20 Nov 2026 14:42:45 +0800</lastBuildDate>
 		
 			<atom:link href="https://ichochy.com/rss.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pi CLI 安装、使用与对接 ZenMux 完整指南</title>
+				<link>https://ichochy.com/posts/ai/202601120.html</link>
+				<pubDate>Fri, 20 Nov 2026 14:42:45 +0800</pubDate>
+				<guid>https://ichochy.com/posts/ai/202601120.html</guid>
+				<description>&lt;p&gt;Pi（Pi Coding Agent）是目前很火的开源终端 AI 编程 Agent，由 Earendil 维护，MIT 协议，GitHub 星数已超 12 万。它核心精简（内置 read / write / edit / bash 四件套），高度可扩展，支持 MCP、Skills、Extensions，能在项目目录里直接读文件、改代码、跑命令。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Fedora 换源指南：一键设置默认使用国内镜像（中科大 USTC 推荐）</title>
 				<link>https://ichochy.com/posts/linux/20261005.html</link>

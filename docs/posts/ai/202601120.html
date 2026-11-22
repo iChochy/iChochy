@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"  xml:lang="zh-CN" lang="zh-CN" >
+<head>
+    <title>Pi CLI 安装、使用与对接 ZenMux 完整指南 &middot; 回忆中的明天</title>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="ai,web,chat,api"/>
+    <meta name="description" content="Pi（Pi Coding Agent）是目前很火的开源终端 AI 编程 Agent，由 Earendil 维护，MIT 协议，GitHub 星数已超 12 万。它核心精简（内置 read / write / edit / bash 四件套），高度可扩展，支持 MCP、Skills、Extensions，能在项目目录里直接读文件、改代码、跑命令。"/>
+    
+    <link type="text/css" rel="stylesheet" href="https://ichochy.com/css/print.css" media="print">
+    <link type="text/css" rel="stylesheet" href="https://ichochy.com/css/poole.css">
+    <link type="text/css" rel="stylesheet" href="https://ichochy.com/css/syntax.css">
+    <link type="text/css" rel="stylesheet" href="https://ichochy.com/css/hyde.css">
+    
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://ichochy.com/apple-touch-icon-144-precomposed.png">
+    <link rel="shortcut icon" href="https://ichochy.com/favicon.png">
+    
+</head>
+
+  <body class="theme-base-08 layout-reverse">
+  <aside class="sidebar">
+  <div id = "title" class="container sidebar-sticky">
+    <div class="sidebar-about">
+      <a href="https://ichochy.com/"><p class="title">回忆中的明天</p></a>
+      <p class="lead">码农小站，写点Java、Swift和感悟</p>
+    </div>
+      <p>
+        <span id="doc_search"></span>
+      </p>
+    <nav>
+      <ul class="sidebar-nav">
+        <li><a href="https://ichochy.com/"> 首页 </a></li>
+        <li><a href="https://ichochy.com/search.html"> 搜索 </a></li>
+        <li><a href="https://ichochy.com/links.html"> 友链 </a></li>
+        <li><a href="https://ichochy.com/about.html"> 简介 </a></li>
+        <li><a href="https://ichochy.com/analytics.html"> 分析 </a></li>
+        <li><a href="https://ichochy.com/sites.html"> 站点 </a></li></ul>
+    </nav>
+    <div class = "other">
+        <ol>
+            <li>&copy; 2020 - 2026 iChochy.</li>
+        </ol>
+    </div>
+  </div>
+  
+  <div id="toc" class="container sidebar-toc" aria-label="文章目录">
+    <div class="toc-card">
+      <p class="toc-title">目录</p>
+      <nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#一安装-pi-cli">一、安装 Pi CLI</a></li>
+        <li><a href="#二基础使用">二、基础使用</a></li>
+        <li><a href="#三pi-支持的服务商provider">三、Pi 支持的服务商（Provider）</a></li>
+        <li><a href="#四对接-zenmux重点">四、对接 ZenMux（重点）</a></li>
+        <li><a href="#五两种方式怎么选">五、两种方式怎么选？</a></li>
+        <li><a href="#六小提示与常见问题">六、小提示与常见问题</a></li>
+        <li><a href="#结语">结语</a></li>
+        <li><a href="#zenmux-邀请奖励">ZenMux 邀请奖励</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </div>
+  </div>
+  
+</aside>
+
+    <main class="content container">
+    <nav aria-label="breadcrumbs">
+  <ol class="breadcrumb">
+    <li>
+      <a href="https://ichochy.com/index.html">首页</a>
+    </li>
+    <li class="active">Pi CLI 安装、使用与对接 ZenMux 完整指南</li>
+  </ol>
+</nav>
+<h1>Pi CLI 安装、使用与对接 ZenMux 完整指南</h1>
+<div class="post">
+  
+
+  
+  <div class="related">
+    <ul class="related-tags">
+      <b>分类:</b>
+      
+      <li>
+        <a href="https://ichochy.com/categories/ai.html">#AI</a>
+      </li>
+      
+    </ul>
+  </div>
+  
+
+
+  <div class="related">
+    <ul class="related-tags">
+  
+      <b>标签:</b>
+      
+      <li>
+        <a href="https://ichochy.com/tags/ai.html">#ai</a>
+      </li>
+      
+      <li>
+        <a href="https://ichochy.com/tags/web.html">#web</a>
+      </li>
+      
+      <li>
+        <a href="https://ichochy.com/tags/chat.html">#chat</a>
+      </li>
+      
+      <li>
+        <a href="https://ichochy.com/tags/api.html">#api</a>
+      </li>
+      
+    
+    </ul>
+  </div>
+
+   <div>
+   <time class="post-date">
+       <b>时间：</b><em>2026/11/20 14:42:45</em>
+       <b>点击：</b><span id="view-count">-</span>次
+    </time>
+   </div>
+<b>原文：</b><a href="https://ichochy.com/posts/ai/202601120.html">https://ichochy.com/posts/ai/202601120.html</a>
+<hr>
+
+  <p>Pi（Pi Coding Agent）是目前很火的开源终端 AI 编程 Agent，由 Earendil 维护，MIT 协议，GitHub 星数已超 12 万。它核心精简（内置 read / write / edit / bash 四件套），高度可扩展，支持 MCP、Skills、Extensions，能在项目目录里直接读文件、改代码、跑命令。</p>
+<p>ZenMux 是一个 AI 大模型 API 聚合平台（LLM API Aggregator）。一个 API Key 就能调用 Claude、GPT、Grok、Gemini、DeepSeek、GLM、Kimi 等大量模型，支持 OpenAI 兼容接口，还有智能路由和按量计费。</p>
+<hr>
+<h3 id="一安装-pi-cli">一、安装 Pi CLI</h3>
+<p><strong>推荐方式（macOS / Linux）</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl -fsSL https://pi.dev/install.sh | sh
+</span></span></code></pre></div><p>官方安装脚本会自动处理依赖，并支持后续用 <code>pi update</code> 升级。</p>
+<p><strong>Windows（PowerShell）</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>powershell -c <span style="color:#e6db74">&#34;irm https://pi.dev/install.ps1 | iex&#34;</span>
+</span></span></code></pre></div><p><strong>npm 方式（需要 Node.js 22.19 或更高版本）</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>npm install -g --ignore-scripts @earendil-works/pi-coding-agent
+</span></span></code></pre></div><p>注意：必须加 <code>--ignore-scripts</code>，这是官方推荐写法。旧包 <code>@mariozechner/pi-coding-agent</code> 已废弃，如果还在用，先卸载再装新包。</p>
+<p>验证安装：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pi --version
+</span></span></code></pre></div><hr>
+<h3 id="二基础使用">二、基础使用</h3>
+<p>进入你要工作的项目目录，然后启动：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cd /home/iChochy/your/project
+</span></span><span style="display:flex;"><span>pi
+</span></span></code></pre></div><p>第一次启动会提示选择 Provider 并登录（支持订阅 OAuth 或直接填 API Key）。</p>
+<p>常用操作：</p>
+<ul>
+<li><code>/model</code> 或 <code>Ctrl+L</code>：切换模型</li>
+<li><code>/login</code>：登录某个 Provider</li>
+<li>输入 <code>@文件名</code>：快速引用文件</li>
+<li><code>pi -p &quot;你的任务&quot;</code>：非交互模式，执行完直接输出结果</li>
+<li><code>pi --continue</code>：继续上一次会话</li>
+<li><code>pi update</code>：更新 Pi 本身</li>
+<li><code>pi update --all</code>：同时更新扩展</li>
+<li><code>pi update --models</code>：刷新模型目录</li>
+</ul>
+<p>Pi 会直接读文件、改文件、执行 bash 命令，<strong>默认不会每次都询问确认</strong>，所以重要项目建议配合 Git 使用，或者先在沙箱环境测试。</p>
+<hr>
+<h3 id="三pi-支持的服务商provider">三、Pi 支持的服务商（Provider）</h3>
+<p>Pi 内置了大量 Provider，支持 <strong>订阅登录（OAuth）</strong> 和 <strong>API Key</strong> 两种方式。以下是目前主要支持的服务商（持续更新中，以 <code>pi</code> 启动后 <code>/login</code> 或官方文档为准）：</p>
+<h4 id="1-支持订阅登录oauth--浏览器登录的服务商">1. 支持订阅登录（OAuth / 浏览器登录）的服务商</h4>
+<ul>
+<li><strong>Anthropic</strong>：Claude Pro / Max</li>
+<li><strong>OpenAI</strong>：ChatGPT Plus / Pro（Codex）</li>
+<li><strong>GitHub Copilot</strong></li>
+<li><strong>xAI</strong>：Grok（X Premium 订阅）</li>
+<li><strong>OpenRouter</strong></li>
+<li><strong>Kimi For Coding</strong></li>
+<li><strong>Radius</strong>（Pi 官方相关网关）</li>
+<li><strong>Meta</strong> 等</li>
+</ul>
+<h4 id="2-支持-api-key-的主要服务商">2. 支持 API Key 的主要服务商</h4>
+<table>
+	<thead>
+			<tr>
+					<th>服务商</th>
+					<th>环境变量示例</th>
+					<th>备注</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Anthropic</td>
+					<td><code>ANTHROPIC_API_KEY</code></td>
+					<td>Claude 系列</td>
+			</tr>
+			<tr>
+					<td>OpenAI</td>
+					<td><code>OPENAI_API_KEY</code></td>
+					<td>GPT 系列</td>
+			</tr>
+			<tr>
+					<td>Google Gemini</td>
+					<td><code>GEMINI_API_KEY</code></td>
+					<td>也支持 Vertex AI</td>
+			</tr>
+			<tr>
+					<td>DeepSeek</td>
+					<td><code>DEEPSEEK_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>xAI</td>
+					<td><code>XAI_API_KEY</code></td>
+					<td>Grok</td>
+			</tr>
+			<tr>
+					<td>OpenRouter</td>
+					<td><code>OPENROUTER_API_KEY</code></td>
+					<td>聚合大量模型</td>
+			</tr>
+			<tr>
+					<td>Mistral</td>
+					<td><code>MISTRAL_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Groq</td>
+					<td><code>GROQ_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Cerebras</td>
+					<td><code>CEREBRAS_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>MiniMax</td>
+					<td><code>MINIMAX_API_KEY</code> / <code>MINIMAX_CN_API_KEY</code></td>
+					<td>全球 / 中国</td>
+			</tr>
+			<tr>
+					<td>Moonshot AI (Kimi)</td>
+					<td><code>MOONSHOT_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Hugging Face</td>
+					<td><code>HF_TOKEN</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Fireworks</td>
+					<td><code>FIREWORKS_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Together AI</td>
+					<td><code>TOGETHER_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>NVIDIA NIM</td>
+					<td><code>NVIDIA_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Amazon Bedrock</td>
+					<td><code>AWS_BEARER_TOKEN_BEDROCK</code> 等</td>
+					<td>支持 ambient 凭证</td>
+			</tr>
+			<tr>
+					<td>Cloudflare AI Gateway / Workers AI</td>
+					<td>需 Account ID + Key</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>ZAI / 智谱相关</td>
+					<td><code>ZAI_API_KEY</code> 等</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>Qwen Token Plan</td>
+					<td>多种 Qwen 相关 Key</td>
+					<td>团队 / 个人 / 中国区</td>
+			</tr>
+			<tr>
+					<td>Xiaomi MiMo</td>
+					<td><code>XIAOMI_API_KEY</code> 等</td>
+					<td>多个区域 Token Plan</td>
+			</tr>
+			<tr>
+					<td>Vercel AI Gateway</td>
+					<td><code>AI_GATEWAY_API_KEY</code></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>其他</td>
+					<td>Ant Ling、Baseten、TypeSafe 等</td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+<p>此外还支持：</p>
+<ul>
+<li><strong>本地模型</strong>：Ollama、LM Studio、vLLM、SGLang、llama.cpp 等（通过 <code>models.json</code> 配置 OpenAI 兼容端点）</li>
+<li><strong>自定义 Provider</strong>：任意 OpenAI / Anthropic / Google 兼容接口，直接写进 <code>~/.pi/agent/models.json</code></li>
+</ul>
+<p>设置环境变量后启动 Pi，或使用 <code>/login</code> 交互式配置即可。完整最新列表可在 Pi 文档 <a href="https://pi.dev/docs/latest/providers">Providers</a> 查看。</p>
+<hr>
+<h3 id="四对接-zenmux重点">四、对接 ZenMux（重点）</h3>
+<p>ZenMux 官方支持两种对接方式，按需选择。ZenMux 本身聚合了 OpenAI、Anthropic、Grok、Google、DeepSeek、智谱（GLM）、Moonshot（Kimi）、阿里（Qwen）、xAI、MiniMax 等大量厂商模型，一个 Key 通吃。</p>
+<h4 id="方式一标准-api-key-配置简单直接推荐大多数人">方式一：标准 API Key 配置（简单直接，推荐大多数人）</h4>
+<ol>
+<li>
+<p>去 <a href="https://zenmux.ai/invite/3KA0VI">ZenMux 控制台</a> 注册/登录，创建 API Key（格式类似 <code>sk-ai-v1-xxx</code>）。</p>
+</li>
+<li>
+<p>设置环境变量（建议写进 <code>~/.zshrc</code> 或 <code>~/.bashrc</code>）：</p>
+</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export ZENMUX_API_KEY<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;sk-ai-v1-你的真实Key&#34;</span>
+</span></span></code></pre></div><ol start="3">
+<li>编辑或创建配置文件 <code>~/.pi/agent/models.json</code>，加入 ZenMux Provider：</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">&#34;providers&#34;</span>: {
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;zenmux&#34;</span>: {
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;baseUrl&#34;</span>: <span style="color:#e6db74">&#34;https://zenmux.ai/api/v1&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;api&#34;</span>: <span style="color:#e6db74">&#34;openai-completions&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;apiKey&#34;</span>: <span style="color:#e6db74">&#34;$ZENMUX_API_KEY&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;models&#34;</span>: [
+</span></span><span style="display:flex;"><span>        {
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;id&#34;</span>: <span style="color:#e6db74">&#34;deepseek/deepseek-flash&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;DeepSeek Flash&#34;</span>
+</span></span><span style="display:flex;"><span>        },
+</span></span><span style="display:flex;"><span>        {
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;id&#34;</span>: <span style="color:#e6db74">&#34;google/gemini-3.8-flash&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;Gemini 3.8 Flash&#34;</span>
+</span></span><span style="display:flex;"><span>        },
+</span></span><span style="display:flex;"><span>        {
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;id&#34;</span>: <span style="color:#e6db74">&#34;anthropic/claude-sonnet-5&#34;</span>,
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;Claude Sonnet 5&#34;</span>
+</span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>      ]
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>  }
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>模型 ID 到 ZenMux 模型列表页查看，格式通常是 <code>供应商/模型名</code>。想加更多模型，直接往 <code>models</code> 数组里继续加即可。</p>
+<ol start="4">
+<li>启动并使用：</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pi --provider zenmux --model deepseek/deepseek-flash
+</span></span></code></pre></div><p>或在 Pi 里输入 <code>/model</code> 选择 <code>zenmux/xxx</code>。</p>
+<p>也可以用命令检查可用模型：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pi --list-models zenmux
+</span></span></code></pre></div><h4 id="方式二oauth-pkce浏览器一键登录自动发现模型">方式二：OAuth PKCE（浏览器一键登录，自动发现模型）</h4>
+<p>适合不想手动管理 API Key、希望自动刷新 Token 的用户。</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pi install npm:@zenmux/pi-zenmux-oauth
+</span></span></code></pre></div><p>然后启动 Pi，执行：</p>
+<pre tabindex="0"><code>/login zenmux
+</code></pre><p>浏览器会自动打开 ZenMux 授权页面，授权完成后返回终端，用 <code>/model</code> 就能看到当前可用的全部 ZenMux 模型。</p>
+<p>退出登录用 <code>/logout</code> 选择 ZenMux 即可。</p>
+<hr>
+<h3 id="五两种方式怎么选">五、两种方式怎么选？</h3>
+<table>
+	<thead>
+			<tr>
+					<th>对比项</th>
+					<th>标准 API Key</th>
+					<th>OAuth PKCE</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>是否需要扩展</td>
+					<td>不需要</td>
+					<td>需要 <code>@zenmux/pi-zenmux-oauth</code></td>
+			</tr>
+			<tr>
+					<td>模型发现</td>
+					<td>需手动写在 models.json</td>
+					<td>自动发现并缓存</td>
+			</tr>
+			<tr>
+					<td>凭证管理</td>
+					<td>自己管理 Key</td>
+					<td>自动刷新 Token</td>
+			</tr>
+			<tr>
+					<td>适用场景</td>
+					<td>固定几个模型、服务器</td>
+					<td>本地开发、想省心</td>
+			</tr>
+	</tbody>
+</table>
+<p>个人建议：日常开发用 <strong>OAuth</strong> 更方便；CI / 服务器 / 固定模型场景用 <strong>API Key</strong> 更稳定。</p>
+<hr>
+<h3 id="六小提示与常见问题">六、小提示与常见问题</h3>
+<ol>
+<li><strong>配置不生效</strong>：确认 <code>ZENMUX_API_KEY</code> 已 export 到当前终端，并且 <code>models.json</code> 是合法 JSON。</li>
+<li><strong>模型不出现</strong>：用 <code>pi --list-models zenmux</code> 检查；OAuth 方式可执行 <code>pi update npm:@zenmux/pi-zenmux-oauth</code> 后再登录。</li>
+<li><strong>401 错误</strong>：检查 Key 是否过期，或重新执行 <code>/login zenmux</code>。</li>
+<li><strong>安全提醒</strong>：不要把 API Key 写进项目文件或截图分享。</li>
+<li>更新扩展：<code>pi update --extensions</code> 或针对单个包更新。</li>
+<li>本地模型：优先用 Ollama / LM Studio 配成 OpenAI 兼容端点，体验接近云端。</li>
+</ol>
+<hr>
+<h3 id="结语">结语</h3>
+<p>Pi + ZenMux 的组合非常适合国内开发者：终端体验干净，模型选择丰富（Pi 原生支持几十家 Provider，ZenMux 再聚合更多），成本可控。安装和配置本身不复杂，花半小时就能跑起来。</p>
+<h3 id="zenmux-邀请奖励">ZenMux 邀请奖励</h3>
+<p><strong>首次充值可获得 5% 奖励</strong><br>
+邀请码: <code>3KA0VI</code><br>
+邀请链接: <a href="https://zenmux.ai/invite/3KA0VI">https://zenmux.ai/invite/3KA0VI</a></p>
+
+  
+
+
+<div class="related">
+    <h2>相关文章</h2>
+    <ul class="related-posts">
+        
+        <li>
+            <h3>
+                <a href="https://ichochy.com/posts/ai/20260930.html">
+                    用 Junie CLI 对接 ZenMux：终端 AI 编程代理的统一模型入口实践
+                </a>
+                <small>
+                    2026/09/30
+                </small>
+            </h3>
+        </li>
+        
+        <li>
+            <h3>
+                <a href="https://ichochy.com/posts/ai/20260812.html">
+                    通过 ZenMux 配置 Codex CLI 完整指南（含 Profiles &#43; 换模型）
+                </a>
+                <small>
+                    2026/08/12
+                </small>
+            </h3>
+        </li>
+        
+        <li>
+            <h3>
+                <a href="https://ichochy.com/posts/ai/20260810.html">
+                    用 Grok Build 对接 ZenMux，解锁更多模型的编码体验
+                </a>
+                <small>
+                    2026/08/10
+                </small>
+            </h3>
+        </li>
+        
+        <li>
+            <h3>
+                <a href="https://ichochy.com/posts/ai/20260509.html">
+                    通过 ZenMux 使用 Claude Code CLI 解锁更多 AI 模型，包括 Claude 所有模型
+                </a>
+                <small>
+                    2026/05/09
+                </small>
+            </h3>
+        </li>
+        
+        <li>
+            <h3>
+                <a href="https://ichochy.com/posts/ai/20260103.html">
+                    NVIDIA NIM 开发平台，提供超多免费大模型
+                </a>
+                <small>
+                    2026/01/03
+                </small>
+            </h3>
+        </li>
+        
+    </ul>
+</div>
+
+
+
+  
+<div class="pagination">
+  
+    
+  <span class="pagination-link older">
+    下一篇：<a href="https://ichochy.com/posts/linux/20261005.html" class="pag-link">Fedora 换源指南：一键设置默认使用国内镜像（中科大 USTC 推荐）</a>
+  </span>
+    
+</div>
+
+
+</div>
+
+
+    </main>
+  </body>
+<script type="text/javascript" src="https://ichochy.com/js/ready.js" defer></script>
+<link rel="preconnect" href="https://NKR7XWIWN9-dsn.algolia.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"/>
+<script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
+<script src = "/js/searchTop.js"></script>
+
+<script data-ad-client="ca-pub-3691661241035911" async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8J2LHY81SL"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+        window.dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-8J2LHY81SL');
+</script></html>
