@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 20 Nov 2026 14:42:45 +0800</lastBuildDate>
+			<lastBuildDate>Mon, 28 Dec 2026 12:43:45 +0800</lastBuildDate>
 		
 			<atom:link href="https://ichochy.com/rss.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BBC 英语学习：一个免费的在线英语听力与点读平台</title>
+				<link>https://ichochy.com/posts/web/20261228.html</link>
+				<pubDate>Mon, 28 Dec 2026 12:43:45 +0800</pubDate>
+				<guid>https://ichochy.com/posts/web/20261228.html</guid>
+				<description>&lt;p&gt;在英语学习过程中，听力和口语是很多学习者需要长期坚持练习的部分。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Pi CLI 安装、使用与对接 ZenMux 完整指南</title>
 				<link>https://ichochy.com/posts/ai/202601120.html</link>

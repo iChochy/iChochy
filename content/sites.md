@@ -4,14 +4,12 @@ date: 2024-06-22T12:07:59+08:00
 ---
 
 ## AI 智能
- 
 Duck：[https://duck.ai](https://duck.ai)    
 Grok：[https://grok.com](https://grok.com)   
 Claude：[https://claude.ai](https://claude.ai)   
 Gemini：[https://gemini.google.com](https://gemini.google.com)  
 ChatGPT：[https://chatgpt.com](https://chatgpt.com)  
 Deepseek：[https://deepseek.com](https://deepseek.com)   
-  
 
 ## AI 聚合平台
 ZenMux：[https://zenmux.ai](https://zenmux.ai/invite/3KA0VI)  
@@ -37,9 +35,10 @@ Emacs：[https://www.gnu.org/software/emacs](https://www.gnu.org/software/emacs)
 ### IDE
 IDEA：[https://www.jetbrains.com/idea](https://www.jetbrains.com/idea)  
 Xcode：[https://developer.apple.com/xcode](https://developer.apple.com/xcode)  
+Eclipse：[https://www.eclipse.org](https://www.eclipse.org)  
+OpenIDEA：[https://openidea.sh](https://openidea.sh)  
 WebStorm：[https://www.jetbrains.com/webstorm](https://www.jetbrains.com/webstorm)  
 PyCharm：[https://www.jetbrains.com/pycharm](https://www.jetbrains.com/pycharm)  
-Eclipse：[https://www.eclipse.org](https://www.eclipse.org)  
 Netbeans：[https://netbeans.apache.org](https://netbeans.apache.org)  
 VSCode：[https://code.visualstudio.com](https://code.visualstudio.com)  
 
@@ -63,8 +62,6 @@ CommonMark：[https://commonmark.org](https://commonmark.org)
 博客园：[http://www.cnblogs.com](http://www.cnblogs.com/ichochy)  
 开源中国：[http://www.oschina.net](http://www.oschina.net)  
 NodeSeek：[https://www.nodeseek.com](https://www.nodeseek.com)    
-Linux.do：[https://linux.do](https://linux.do)    
-V2ex：[https://v2ex.com](https://v2ex.com)  
 
 ## 域名管理
 TLD-List：[https://tld-list.com](https://zh-hans.tld-list.com)  

@@ -7,6 +7,7 @@ iChat：[https://github.com/ichochy/iChat](https://github.com/ichochy/iChat)
 iTranslation：[https://github.com/ichochy/iTranslation](https://github.com/ichochy/iTranslation)  
 
 ### Web
+BBC：[https://github.com/ichochy/BBC](https://github.com/ichochy/BBC)  
 NCE：[https://github.com/ichochy/NCE](https://github.com/ichochy/NCE)  
 iLRC：[https://github.com/ichochy/iLRC](https://github.com/ichochy/iLRC)  
 iReader：[https://github.com/ichochy/iReader](https://github.com/ichochy/iReader)  
@@ -45,12 +46,14 @@ iReader：[https://github.com/ichochy/iReader](https://github.com/ichochy/iReade
 
 ## 推荐  
 ### AI 聚合平台
-#### 支持 Claude、OpenAI、XAI、Gemini、DeepSeek 等……
-ZenMux：[API 聚合平台](https://mleo.site/api)   
+ZenMux：[API 聚合平台](https://mleo.site/api)    
+支持 Claude、OpenAI、XAI、Gemini、DeepSeek 等……
+
 
 ### VPS
-#### 泰国、印尼、菲律宾、马来西亚、亚太等……
 Lightnode：[1C2G-$7.71/Month](https://mleo.site/vps)   
+泰国、印尼、菲律宾、新加坡、马来西亚、亚太等……
+
 
 #### 美国(Month)
 CloudCone：[1C1G20G-$5.2/Month](https://app.cloudcone.com.cn/compute/create?ref=11052)   
