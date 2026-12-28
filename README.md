@@ -10,7 +10,7 @@ iTranslation：[https://github.com/ichochy/iTranslation](https://github.com/icho
 BBC：[https://github.com/ichochy/BBC](https://github.com/ichochy/BBC)  
 NCE：[https://github.com/ichochy/NCE](https://github.com/ichochy/NCE)  
 iLRC：[https://github.com/ichochy/iLRC](https://github.com/ichochy/iLRC)  
-iReader：[https://github.com/ichochy/iReader](https://github.com/ichochy/iReader)  
+Tap：[https://github.com/ichochy/Tap](https://github.com/ichochy/Tap)  
 
 ## 联系方式
 > Email：[qim.dev@icloud.com](mailto:qim.dev@icloud.com)  
